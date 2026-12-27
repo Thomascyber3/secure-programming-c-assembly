@@ -221,3 +221,62 @@ They demonstrate my ability to evaluate program behavior, verify technical resul
 ---
 
 All exercises were conducted within authorized academic laboratory environments for educational and defensive cybersecurity purposes.
+
+
+
+## Supporting Source Code
+
+The following files contain transcriptions of the AI-assisted programs evaluated, compiled, and independently tested during my CYOP 635 graduate coursework.
+
+| Source Code | Purpose |
+|---|---|
+| [Secure C Input Validation](secure_input.c) | Bounded input, length validation, and error handling |
+| [Assembly Permission Checker](permission.s) | Bitwise operations, conditional branching, and simulated permission validation |
+
+## Supporting Laboratory Evidence
+
+### 1. Assembly Calculator
+
+Successful compilation and execution of a 32-bit Assembly calculator, demonstrating integer addition and user input processing.
+
+![Assembly Calculator](assembly-calculator-result.png)
+
+### 2. Assembly File Reader
+
+Successful execution of a NASM program that reads and displays the contents of a selected text file.
+
+![Assembly File Reader](assembly-file-reader.png)
+
+### 3. TCP Server Port Modification
+
+Verified the modified TCP server listening on port 8081 and successfully receiving a message.
+
+![TCP Server Communication](tcp-server-port-8081.png)
+
+### 4. Secure C Compilation and Runtime Testing
+
+Compiled the C program using strict GCC warning options and tested valid and oversized inputs.
+
+![C Compilation and Runtime Testing](c-compilation-runtime-tests.png)
+
+### 5. C Boundary and End-of-File Testing
+
+Verified input-length restrictions, oversized input rejection, and safe handling of end-of-file conditions.
+
+![C Boundary Testing](c-boundary-eof-tests.png)
+
+### 6. Assembly Write Permission Disabled
+
+Verified that permission value 4 produces a disabled write-permission result and exit status 1.
+
+![Assembly Permission Disabled](assembly-permission-disabled.png)
+
+### 7. Assembly Write Permission Enabled
+
+Verified that permission value 6 produces an enabled write-permission result and exit status 0.
+
+![Assembly Permission Enabled](assembly-permission-enabled.png)
+
+---
+
+These screenshots represent original academic laboratory evidence. The source code files are tested transcriptions of the AI-assisted programming examples. The permission exercise simulates permission logic rather than modifying actual operating-system permissions.
